@@ -1,0 +1,75 @@
+                    Cloud Storage
+                       ----------> S3 in AWS
+                       ----------> Blob storage in Azure
+
+--> Cloud storage is GCP's unlimted storage service
+--> It is used to storae and retrieve data such as:
+1. PDF and word document
+2. Images and Videos
+3. Backup files
+4. Log files
+3. website static conetnts
+
+--> Data stored in Bucket.
+--> min and max object capcity: 0 byte to 5TB
+--> Durability: 99.99999999% (11 nines)
+--> Availability: 99.99%
+
+**GCP Storage Classes:**
+--> GCP provide four major storage classses:
+1. Standard: Default
+--> Frequently accessed data
+-->pricing: $0.020 - $0.026/gb/month
+
+2. Nearline storage:
+--> infrequenty acceessed data
+--> min duration is 30 days
+--> early deletion fees charged if object deleted before 30 days
+--> pricing = $0.010 - $0.012/gb/month
+--> data retrieval charges = $0.01/gb
+
+3. Coldline storage:
+--> low cost storage
+--> rarely accessed data
+--> min storage duration is 90 days
+-->pricing: $0.007 - $0.009/gb/month
+--> data retrieval cost = 0.02/gb
+
+4. Archive storage:
+--> lowest cost storage
+--> used to store long lived data
+--> ideal for store and forget data
+--> latency is low 
+--> min storage duration is 365 days
+
+--> In Google Cloud Platform (GCP) Cloud Storage, Multi-Region, Dual-Region, Region, and Zone describe the geographical locations where your data is stored and how it is protected against infrastructure failures.
+
+1. Region
+--> A Region is a specific geographical area where Google Cloud has multiple data centers.
+
+2. Dual-Region
+--> A Dual-Region means your data is stored across two specific Google Cloud regions.
+--> Data is replicated across two regions.
+--> Provides protection against a regional failure.
+--> Offers high availability and disaster recovery.
+
+3. 3. Multi-Region
+--> A Multi-Region means your data is stored redundantly across multiple Google Cloud regions within a large geographical area.
+--> Data is stored across multiple regions.
+--> Provides high availability and geographic redundancy.
+--> Google manages the placement of data.
+
+**There are two access-control models:**
+1. Uniform bucket-level access (IAM).
+2. Fine-grained access control (ACL).
+
+1. Uniform bucket-level access
+--> Uniform bucket-level access means you manage permissions using IAM (Identity and Access Management) 
+
+2. Fine-grained access control (ACL)
+--> ACL stands for Access Control List.
+--> It allows you to manage permissions at both:
+Bucket level.
+Individual object level.
+
+--> Unlike Uniform access, you can give different users different permissions for different objects.
