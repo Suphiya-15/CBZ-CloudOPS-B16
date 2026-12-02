@@ -1,0 +1,38 @@
+                           Compute Engine
+                               ----------------> EC2 in AWS
+                               ----------------> Virtual Machine in Azure
+
+--> Compute engine is an Infrastructure as a Service that allow us to create and manage virtual machines.
+--> Steps to create Instance:
+1. tags
+2. select region and zone
+3. Machine type --------> Instance type in AWS
+4. select OS and disk type ---> storage in AWS
+5. firewall ---> security group in AWS
+
+**Disk type**
+--> PD : Persistent Disk
+----> It is block storage device works like physical hard drive.
+1. PD-standard
+2. pd-balanced
+3. Pd-SSD
+4. Pd-extreme
+
+**Purchasing Options**
+1. On-demand Instance
+2. Committed Use Discounts (CUD) --> Saving plans in AWS
+3. Spot Instance
+4. Sole Tenant nodes --> Dedicated host
+5. Reservation --> capacity reservation in AWS
+6. Sustained Use Disconts (Automatic)
+--> discount automatically applied if VM runs a significant portion of the month
+--> No commitment required
+--> Discount based on usage time
+
+    Monthly Usage                           Discount%
+      0% - 25%                                0%
+      25% - 50%                               20%
+      50% - 75%                               40%
+      75% - 100%                              60%
+
+      

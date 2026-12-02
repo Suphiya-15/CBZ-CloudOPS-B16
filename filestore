@@ -1,0 +1,13 @@
+                   Filestore
+                       --------> EFS in AWS
+                       --------> Azure file in Azure
+
+--> nfs protocol works on 2049 port no
+
+--> commands to mount filesystem
+sudo su -
+apt update
+apt install nfs-common -y
+mkdir /mnt/nfs
+mount <filestore_ip>:/<filestore_name> /mnt/nfs
+cd /mnt/nfs 
