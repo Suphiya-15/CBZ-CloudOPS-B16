@@ -1,0 +1,35 @@
+                               VPC
+                    Virtual Private Cloud
+                                 ---------> VPC in AWS 
+                                 ---------> Vnet in Azure
+
+
+10.0.0.0/n
+here n defines network size
+CIDR?
+
+10.0.0.0/23
+-----------> 512 ip address
+
+10.0.0.0/24
+-----------> 256 ip address
+
+/16 to /28
+
+/16 ----> 65636
+/28 ----> 16
+/32 ---> 1 
+
+/22
+--> /24 /26
+
+difference:
+1. GCP VPC : Global
+--> subnets are regional
+--> VPC itself is not tied to any single regional
+
+2. AWS VPC : regional
+--> subnet are tied to specific AZ
+--> you create a soecific VPC for each region
+
+

@@ -1,0 +1,13 @@
+                           CloudSQL
+                               -----> RDS in AWS
+                               -----> Azure SQL database in Azure
+AWS --> 8 Engine options
+Azure ---> 1 engine option 
+GCP --> 3 engine options
+
+supported engines:
+1. Mysql
+2. PostreSQL
+3. SQL server
+
+
