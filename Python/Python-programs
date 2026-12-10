@@ -1,0 +1,25 @@
+Program 1: Basic arithmatic operators
+a = 10
+b = 20
+
+print("Addition:", a + b)
+print ("Subtraction:", a - b)
+print("Multiplication:", a * b)
+print("Division:", a / b)
+
+-------------------------------------------------------------------------------
+hw: create a program for shopping bill
+
+---------------------------------------------------------------------------------
+Program 2 : take user input
+name = input("Enter your name: ")
+print ("Hello",name)
+#input() function is used to take input from user. It takes input as string by default. If you want to take input as integer or float, you need to convert it using int() or float() function.
+
+-----------------------------------------------------------------------------------------
+Program 3: calculate sum of two numbers
+
+num1 = int (input ("Enter first number: "))
+num2 = int (input ("Enter second number: "))
+sum = num1 + num2
+print ("The Sum is: ", sum)
