@@ -23,3 +23,42 @@ num1 = int (input ("Enter first number: "))
 num2 = int (input ("Enter second number: "))
 sum = num1 + num2
 print ("The Sum is: ", sum)
+
+-------------------------------------------------------------------------------------
+
+program 4: if-else
+
+age = 18
+if age >= 18 :
+    print ("YOu are eligible to vote")
+else:
+    print ("You are not eligible to vote")
+
+------------------------------------------------------------------------------------
+Program 5 :Devops script
+
+response = input ("Enter application status:")
+if response == "200":
+    print("Application is healthy")
+else:
+    print("Application is down or unhealthy")
+
+-----------------------------------------------------------------------------------
+program 6: if-elif-else
+
+deployemnt = input ("Enter deployment status:")
+if deployemnt == "success":
+    print("Deployment completed successfully")
+elif deployemnt == "failure":
+    print("Deployment failed. check logs")
+else :
+    print ("Deployment is in progress")
+---------------------------------------------------------------------------------   
+
+program 7: for loop
+
+server_list = ["web1", "web2", "db1", "app1"]
+
+for a in server_list:
+    print ("Checking server:", a)
+    
