@@ -1,0 +1,67 @@
+
+--> List , tuple, set and dictionaries
+
+1. List
+--> List is a collection of items that are ordered changable (mutable)
+
+**Key characteristics**
+1. Ordered : the items in a list have a defined order, and this order will not change unless you explicitly modify it.
+
+2. Mutable : You can change, add, removeitems after the list has been created.
+
+3. Allow Duplicates : lists can contains multiple items with the same value.
+eg:
+
+mylist = [1, 2, 3, "seema", "atul", 3]
+
+--> what can we store in a list as a devops engg
+1. EC2 instance IDs
+2. Docker container names
+3. pod names
+4. file names
+5. application names
+
+
+2. Tuple :
+-->A tuple similar to a list, with one key diference tuples are immutable.
+
+**Key charactristics**
+1. Orderd
+2. Immutable: once created, you can notmodify a tuple
+3. allow duplications
+eg:
+
+mytuple = (1, 2, 3, "seema", "atul", 3)
+
+--> what can we store ina tuple as s devops :
+1. supported application ports
+2. access key
+3. static server configuration
+
+3. Dictionaries
+--> A dictionary is a collection of key value pair. 
+--> eacj key is unique and it is used  to access the value.
+
+**Key charactristics**:
+1. orderd
+2. mutable
+3. unique keys
+eg:
+
+dictionary= {"name" : "Seema" , "Age" : 25 , "city" : "Mumbai"}
+
+--> what can we store in a set as a devops engg:
+1. unique server ip addresses
+2. docker image tags
+3. deployment IDs
+4. user names
+
+4. sets
+--> A set is a collection of unique items.
+
+**key charactristics**
+1. unordered
+2. mutable
+3. No duplicates
+eg: 
+myset = {1, 2, 3, "seema", "atul", 3, 3}

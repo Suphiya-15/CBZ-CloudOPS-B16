@@ -61,4 +61,53 @@ server_list = ["web1", "web2", "db1", "app1"]
 
 for a in server_list:
     print ("Checking server:", a)
+
+---------------------------------------------------------------------------------
+#lists, Tuples, Sets, Dictionaries
+program 8: Lists
+
+mylist = [1, 2, 3, "seema", "atul", 3]
+print(mylist)
+print(mylist[3])
+print(mylist[4])
+
+mylist.append("Amit")
+print(mylist)
+
+mylist.remove("seema")
+print(mylist)
+
+--------------------------------------------------------------------------------
+program 9 : devops script 
+
+
+servers = [ "192.168.1.10" ,
+            "192.168.1.11" ,
+            "192.168.1.12"
+          ]
+print("Server IP Address:")
+for ip in servers:
+    print(ip)
+
+--------------------------------------------------------------------------------
+program 10: Tuples
+
+config = ("Linux", "ap-south-1", 22)
+
+print("Operating System:", config[0])
+print("AWS region:", config[1])
+print("SSH port:", config[2])
+
+--------------------------------------------------------------------------------
+
+program 11: Sets
+
+environments = { "Development", "Production", "Testing" , "deployment"}
+print( " Available environments:")
+for env in environments:
+    print( env )
+
+--------------------------------------------------------------------------------
+
+
     
