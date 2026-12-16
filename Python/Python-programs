@@ -108,6 +108,230 @@ for env in environments:
     print( env )
 
 --------------------------------------------------------------------------------
+program 12 : Functions
+
+def greet_user():
+    print("Hello", "Welcome to DevOps training")
+
+greet_user()
+
+--------------------------------------------------------------------------------
+
+program 13 : Functions
+
+def server_info():
+    print("Server Name: Webserver")
+    print("Operating System: Linux")
+    print("Server Status: Running")
+
+server_info()
+
+-----------------------------------------------------------------------------
+
+program 14: functions with parameters
+
+def server_status(server_name):
+    print(server_name , "is running")
+
+server_status("Webserver")
+server_status("Database server")
+server_status("Application server")
+
+------------------------------------------------------------------------------
+program 15: functions with parameters
+
+
+def check_cpu(cpu):
+    if cpu > 80:
+        print("Warning: High CPU usage")
+    else:
+        print("CPU usage is normal")
+
+check_cpu(80)
+check_cpu(90)
+check_cpu(40)
+
+------------------------------------------------------------------------------
+program 16: functions with return value
+
+    def add_numbers(a,b)
+        return a + b
+
+    result = add_numbers(10,10)
+    print("The sum is:", result)
+
+------------------------------------------------------------------------------
+program 17: local and global variables
+
+
+
+x = 20
+def my_function():
+    #x = 10
+    print(x)
+
+my_function()
+print(x)
+
+------------------------------------------------------------------------------
+program 18: math module
+
+import math
+
+result = math.sqrt(16)
+print(result)
+
+cos_val = math.cos(0)
+print(cos_val)
+
+----------------------------------------------------------------------------------
+
+program 19: time module
+
+import time
+
+current_time = time.ctime()
+print("Current time is: ", current_time)
+
+print ("Deployment started")
+time.sleep(5)
+print("Deployment finished")
+
+current_time1 = time.strftime("%y-%m-%d  %H:%M:%S")
+print(current_time1)
+
+----------------------------------------------------------------------------------
+program 20: os module 
+
+
+import os
+
+path = os.getcwd()
+print(path)
+
+files = os.listdir()
+print(files)
+
+os.mkdir("backup")
+print("Backup folder created")
+
+--------------------------------------------------------------------------------
+
+program 21 : file handling
+
+#file = open("demo.txt","r")
+
+
+#file modes:
+#1. r - read mode = opens the file for reading (default mode)if the file does not exist, it throws an error.
+#2. w - write mode = opens the file for writing. If the file already exists it will overwrite the existing file. If the file does not exist, it creates a new file.
+#3. a - append mode = opens the file for writing. If the file already exists it will add new data at the end. if the file does not exist, it creates a new file.
+
+file = open("demo.txt","w")
+file.write("Hello, this is a demo file.\n")
+file.write("This file is created for demo purpose.\n")
+file.close()
+
+------------------------------------------------------------------------------
+
+program 22: reading from a file
+
+file = open("demo.txt","r")
+content = file.read()
+print(content)
+file.close()
+
+------------------------------------------------------------------------------
+program 23: reading line by line
+
+file = open("demo.txt","r")
+for i in file:
+    print(i)
+file.close()
+
+------------------------------------------------------------------------------
+program 24: apppending to a file
+
+file = open("demo.txt","a")
+file.write("\n This is new line")
+file.write("\n This is second new line")
+file.close()
+
+------------------------------------------------------------------------------
+program 26: writing into CSV file
+
+
+import csv
+
+data = [
+    ["Name","Role","Salary"],
+    ["Seema","Devops Engg", 50000],
+    ["Atul","Cloud Engg", 45000],
+    ["Zoya","Linux Admin", 40000],
+    ["Amit","SRE",60000]
+]
+
+with open("Employee.csv","w") as file:
+    writer = csv.writer(file)
+    writer.writerows(data)
+
+print("CSV file create successfully")
+
+
+------------------------------------------------------------------------------
+program 27: reading from CSV file
+
+
+import csv
+
+with open("Employee.csv","r") as file:
+    reader = csv.reader(file)
+
+    for row in reader:
+        print(row)
+
+------------------------------------------------------------------------------
+
+program 28: writing into JSON file
+
+
+import json
+
+server = {
+    "server": "web-server",
+    "port": 8080,
+    "ip": "127.0.0.1",
+    "username": "admin",
+    "status":"running"
+}
+
+with open("server.json","w") as file:
+    json.dump(server, file, indent=4)
+
+print("JSON file created successfully")
+
+
+------------------------------------------------------------------------------
+program 29: reading from JSON file
+
+
+import json
+
+with open("server.json","r") as file:
+    data = json.load(file)
+
+print(data)
+print("Server:",data["server"])
+print("Server IP:",data["ip"])
+print("Server port:",data["port"])
+print("Server username:",data["username"])
+
+
+
+------------------------------------------------------------------------------
+
+
+
 
 
     

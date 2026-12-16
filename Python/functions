@@ -1,0 +1,22 @@
+                                 Function
+
+--> A function is a block of resuable code that performs a specific task.
+--> for devops engg functions are useful for-
+1. checking disk space
+2. monitoring memory and CPU
+3. checking server status
+4. staring and stoping services
+
+**Defining and calling function** :
+
+def function_name() :
+        # code
+
+here,
+def is the keyword that tells python we are defining function.
+function_name is the name of function
+() parantheses are used to define any input
+: indicated start of function
+
+function_name()
+
