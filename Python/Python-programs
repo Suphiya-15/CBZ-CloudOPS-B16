@@ -330,6 +330,51 @@ print("Server username:",data["username"])
 
 ------------------------------------------------------------------------------
 
+program 30 : subprocess module
+
+import subprocess
+
+subprocess.run(["pwd"])
+
+------------------------------------------------------------------------------
+program 31 : subprocess module
+
+import subprocess
+
+subprocess.run(["touch", "demo.txt"], check=True)
+
+print("File created successfully")
+
+subprocess.run(["cp", "demo.txt", "backup.txt"], check=True)
+
+print("File copied successfully")
+
+------------------------------------------------------------------------------
+program 32: boto3 s3 example
+
+import boto3
+
+s3 = boto3.client("s3")
+response = s3.list_buckets()
+
+for bucket in response["Buckets"]:
+    print(bucket["Name"])
+
+------------------------------------------------------------------------------------------------
+
+program 33: boto3 s3 file upload example
+
+import boto3
+
+s3 = boto3.client("s3")
+
+bucket_name = "source-bucket-45862"
+file_name = "demo.txt"
+
+s3.upload_file(file_name, bucket_name, file_name)
+print("File uploaded Successfully")
+
+------------------------------------------------------------------------------------------------
 
 
 
